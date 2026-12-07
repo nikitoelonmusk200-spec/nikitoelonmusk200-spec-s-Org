@@ -1,0 +1,6 @@
+{
+  "name": "Guiné-Go",
+  "description": "Sistema multiplataforma de gestão de paragens, veículos e viagens para a Guiné-Bissau em Flutter, Dart e Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
